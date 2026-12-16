@@ -88,7 +88,9 @@ public enum Particles {
     SMOKE_NORMAL(ParticleProperty.DIRECTIONAL),
     
     /** @see ParticleEffect#SNOWBALL */
-    SNOWBALL,
+    // ITEM_SNOWBALL particle effect was removed in Minecraft 26.4
+    // See: https://www.minecraft.net/es-es/article/minecraft-java-edition-26-4
+    //SNOWBALL,
     
     /** @see ParticleEffect#SNOW_SHOVEL */
     SNOW_SHOVEL(Arrays.asList("POOF"), ParticleProperty.DIRECTIONAL),
