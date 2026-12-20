@@ -52,10 +52,10 @@ public class MinecraftVersion implements Comparable<MinecraftVersion> {
     public static final MinecraftVersion v26_1_2 = new MinecraftVersion(26, 1, 2);
     public static final MinecraftVersion v26_2 = new MinecraftVersion(26, 2, 0);
     public static final MinecraftVersion v26_3 = new MinecraftVersion(26, 3, 0);
-    public static final MinecraftVersion v26_4 = new MinecraftVersion(26, 4, 0);
+    public static final MinecraftVersion v26_4_1 = new MinecraftVersion(26, 4, 1);
     
     public static final MinecraftVersion OLDEST_VERSION = v1_8;
-    public static final MinecraftVersion LATEST_VERSION = v26_4;
+    public static final MinecraftVersion LATEST_VERSION = v26_4_1;
     public static final MinecraftVersion CURRENT_VERSION = getCurrentVersion();
     public static final String CURRENT_BUKKIT_VERSION = getCurrentBukkitVersion();
     
